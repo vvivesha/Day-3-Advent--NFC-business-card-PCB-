@@ -7,6 +7,10 @@
 - While designing, I attempted to change the color of the PCB business card itself. However, The smiley face drawings on either side of the card wouldn't show up when viewed in 3D-mode, so I just stuck with the green color. I also wanted to have a double-sided card that had a winky-smiley face whilst the other side would have a ^.^ face. The face on the back-silkcover's side unfortunately was nowhere to be seen, so to be safe, I decided to omit that part of the card's design.
 
 ## Bill of Materials (BOM):
+<img width="706" height="415" alt="site order page 2" src="https://github.com/user-attachments/assets/58310d01-432c-4e0f-8255-3b88345c60d0" />
+<img width="285" height="242" alt="bom order cart" src="https://github.com/user-attachments/assets/4a6a058e-a6cc-4922-8417-5baf06e2f68d" />
+- For those who'd like to give it a shot and order*
+- The total price (USA): $17.28 (233.10g)
 
 ## Images (to admire wholeheartedly!!):
 <img width="307" height="240" alt="Schematic iirc" src="https://github.com/user-attachments/assets/a522810f-0be2-49cd-ae68-e36a5186b703" />
