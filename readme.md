@@ -7,4 +7,8 @@
 - While designing, I attempted to change the color of the PCB business card itself. However, The smiley face drawings on either side of the card wouldn't show up when viewed in 3D-mode, so I just stuck with the green color. I also wanted to have a double-sided card that had a winky-smiley face whilst the other side would have a ^.^ face. The face on the back-silkcover's side unfortunately was nowhere to be seen, so to be safe, I decided to omit that part of the card's design.
 
 ## Bill of Materials (BOM):
-- 
+
+## Images (to admire wholeheartedly!!):
+<img width="307" height="240" alt="Schematic iirc" src="https://github.com/user-attachments/assets/a522810f-0be2-49cd-ae68-e36a5186b703" />
+<img width="745" height="578" alt="3d viewer" src="https://github.com/user-attachments/assets/67e7f176-27aa-4a9b-83f1-1956d9f53a59" />
+<img width="250" height="203" alt="schematic 1" src="https://github.com/user-attachments/assets/aa56e232-d46a-4a22-b6e2-9b42c014dfbb" />
