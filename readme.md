@@ -3,8 +3,9 @@
 
 ## Description:
 - This business card can light up thanks to its LED! It also features a happy smiley face to encourage people to check it out. This is KEY to getting them to consider my imaginary or future business; this PCB buisness card also includes my name for contact reasons. 
-- I origianly aimed for an iPad-shaped PCB buisness card, but I decided against it in favor of the current, unique shape. In my opinion, it resembles the shape of an opened book, just a bit!
+- I originally aimed for an iPad-shaped PCB business card, but I decided against it in favor of the current, unique shape. In my opinion, it resembles the shape of an opened book, just a bit!
 - While designing, I attempted to change the color of the PCB business card itself. However, The smiley face drawings on either side of the card wouldn't show up when viewed in 3D-mode, so I just stuck with the green color. I also wanted to have a double-sided card that had a winky-smiley face whilst the other side would have a ^.^ face. The face on the back-silkcover's side unfortunately was nowhere to be seen, so to be safe, I decided to omit that part of the card's design.
+   - About the color... the Bill of Materials as shown in the next section of this readme.md document shows the price of a black PCB, not a green one! If you'd like to order any other color (there are more options on the site seen in the images below), then just know that you have the option to do so.
 
 ## Bill of Materials (BOM):
 <img width="706" height="415" alt="site order page 2" src="https://github.com/user-attachments/assets/58310d01-432c-4e0f-8255-3b88345c60d0" />
